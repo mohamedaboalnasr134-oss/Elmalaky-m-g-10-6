@@ -43,7 +43,7 @@ export default function Contest() {
   return (
     <>
       <div className="container context mt-20 p-10">
-        <div className="grid grid-cols-3 gap-10">
+        <div className="grid grid-cols-2 gap-10">
             <div className="col-span-1">
               <img src={img1} alt=''  className="w-full h-64 object-cover rounded-lg" />
             </div>
