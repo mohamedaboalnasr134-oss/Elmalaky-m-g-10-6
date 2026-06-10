@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "@heroui/styles"; 
+
+
+.home{
+background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("/image.webp");
+ background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+.context{
+background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("/wood.jpg");
+ background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
